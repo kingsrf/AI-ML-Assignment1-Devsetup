@@ -1,0 +1,16 @@
+# VS Code
+.vscode/
+
+# Python Virtual Environment
+/venv/
+
+# Jupyter Notebook Checkpoints
+# Auto-generated backup files created by Jupyter.
+.ipynb_checkpoints/
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# System-specific files (optional but good practice)
+.DS_Store
